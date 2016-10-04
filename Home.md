@@ -64,9 +64,11 @@ consumer.consume((data, ack) => {
 3. stop all the `mailer` process and queue at least 3 more jobs, then restart the process, does it queue them? 
 4. open the service again what happens? does it send the emails?
 5. try adding a name parameter in the queue options and restart the service, check the dashboard
+
 ``` javascript
 const consumer = exchange.queue({ key: 'register.user', name: 'mailer' });
 ```
+
 6. do again the number 2, 3 and 4 from the list above, what happens?
 
 
