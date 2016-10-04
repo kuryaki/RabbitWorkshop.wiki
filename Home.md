@@ -9,7 +9,7 @@ That means clone this repo and then create a Rabbitmq instance either via CloudA
 
 ## Exercise 0 - send emails on register
 
-**1. Add [Jackrabbit](https://github.com/hunterloftis/jackrabbit) (Super basic AMQP client)**
+**I. Add [Jackrabbit](https://github.com/hunterloftis/jackrabbit) (Super basic AMQP client)**
 
 ```javascript
 const jackrabbit = require('jackrabbit');
@@ -19,14 +19,14 @@ const exchange = rabbit.topic('jsconf');
 
 There are 3 types of Exchanges Direct, Fanout, Topic, for the sake of the workshop we are going to use topic that can behave as both.
 
-**2. Publish the user to a key**
+**II. Publish the user to a key**
 
 ```javascript
 exchange.publish(user, { key: 'register.user' })
 ```
 First parameter is the `payload` of the message, the second parameter is the options where one of the options is the routing key. 
 
-**3. Build the service**
+**III. Build the service**
 
 * Make a folder named mailer
 * Create an index.js file in it
@@ -57,7 +57,7 @@ consumer.consume((data, ack) => {
 * access the app at (http://localhost:3000)
 * register a new user (this will queue a job)
 
-**4. Experiment with the service**
+**IV. Experiment with the service**
 
 1. check the dashboard in the queues, how are they named?, how many there are? look for the one that is bind to the key
 2. launch another instance of the mailer, and queue at least 3 more jobs, what happens?
