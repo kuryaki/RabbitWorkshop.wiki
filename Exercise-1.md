@@ -19,7 +19,7 @@
 5. Change the consumer to print a different message, ie. `send analytics to..`
 6. Make a register
 
-II. Detect which key is being used
+**II. Detect which key is being used**
 
 The consumer receives 4 parameters:
 
@@ -39,7 +39,7 @@ consumer.consume((data, ack, nack, metadata) => {
 
 this routing key can be used to apply logic to the data received
 
-**III. Sink messages in a single place
+**III. Sink messages in a single place**
 
 Publish from user login and also from the mailer service once it have "sent the email"**
 
@@ -52,7 +52,7 @@ router.post('/login', passport.authenticate('local'), (req, res) => {
 
 Try Register and Login again
 
-**IV. Change multiple keys to wildcards
+**IV. Change multiple keys to wildcards**
 
 ```
 const consumer = exchange.queue({ keys: ['*.user'], name: 'user analytics' });
