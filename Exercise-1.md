@@ -60,4 +60,24 @@ Try Register and Login again
 const consumer = exchange.queue({ keys: ['*.user'], name: 'user analytics' });
 ```
 
+Remove the queue using the dashboard and then change and relaunch the service
+
 Try Register and Login again
+
+**V. Make queue exclusive instead of durable**
+
+```
+const consumer = exchange.queue({ keys: ['*.user'], exclusive: true });
+```
+
+Remove the queue using the dashboard and then change and relaunch the service
+
+Try Register and Login again
+
+Stop the service
+
+Try Register and Login again
+
+Check the dashboard
+
+Try to launch another instance of the service
