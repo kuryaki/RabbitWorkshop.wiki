@@ -1,5 +1,7 @@
 ## Exercise 1 - send user analytics on register/login/emails
 
+Basic routing and Pub/Sub
+
 **I. Build the service analytics**
 
 1. Make a copy of mailer named analytics
