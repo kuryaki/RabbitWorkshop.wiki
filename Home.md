@@ -1,4 +1,4 @@
-# Welcome to the JSConf 2016 RabbitMQ + NodeJS Workshop !!!
+# RabbitMQ + NodeJS Workshop
 
 ## Setup
 **Getting everything ready**
@@ -8,6 +8,8 @@ That means clone this repo and then create a Rabbitmq instance either via CloudA
 ![RabbitMnger](https://cldup.com/JDIPcAaUBV.png)
 
 ## Exercise 0 - send emails on register
+
+Basic produce/consume
 
 **I. Add [Jackrabbit](https://github.com/hunterloftis/jackrabbit) (Super basic AMQP client)**
 
@@ -70,7 +72,6 @@ consumer.consume((data, ack) => {
     ```
 
 6. do again the number 2, 3 and 4 from the list above, what happens?
-
 
 
 
