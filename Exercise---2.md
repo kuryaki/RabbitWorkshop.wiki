@@ -1,6 +1,8 @@
 ## Exercise 2 - Users service
 
-Basic RPC
+Basic RPC 
+
+Note in order for the app to work we need to do it for all the user methods
 
 **I. Create a users service**
 
@@ -52,3 +54,7 @@ What happened to flow?
 Make the service crash ie, `console.log(boom)`
 
 What happened to explicit errors?
+
+**Bonus Points**
+
+Make the users persist to a DB and change the service without restarting the app
