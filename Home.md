@@ -20,7 +20,7 @@ $ cd RabbitWorkshop
 RabbitWorkshop/$ npm install
 ```
 
-Lets explore whats already existing...
+Lets explore whats already created...
 
 ## Exercise 0 - send emails on register
 
