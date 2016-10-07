@@ -7,6 +7,21 @@ That means clone this repo and then create a Rabbitmq instance either via CloudA
 
 ![RabbitMnger](https://cldup.com/JDIPcAaUBV.png)
 
+Clone this repo
+
+```
+$ git clone https://github.com/kuryaki/RabbitWorkshop.git
+```
+
+Install all dependencies
+
+```
+$ cd RabbitWorkshop
+RabbitWorkshop/$ npm install
+```
+
+Lets explore whats already existing...
+
 ## Exercise 0 - send emails on register
 
 Basic produce/consume
